@@ -1,10 +1,13 @@
-Version 11 - Titles-only header drop-downs
-Updated November 23, 2026
+14
 
-The Platform, Industries, The Intelligent Factory and Company drop-downs in the
-header now show page titles only. The subtext under each title is removed and the
-menus are tighter. Applies to every page.
+Version 14 - Resource Center
+Updated December 7, 2026
+
+Adds the Resource Center (menu: Resources) with the Cost Control Corner
+(five pieces) and Videos (five YouTube videos) sections. Articles, Blog, Published Articles and Research
+sections are built in and hidden until they have content.
+See CHANGELOG.md and docs/ADDING-INSIGHTS.md.
 
 Working folder: C:\Apps\EnvoyWebsite3\envoy-website
 
-Next enhancement: Version 12, unless Gordon specifies another version.
+Next enhancement: Version 15, unless Gordon specifies another version.

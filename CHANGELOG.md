@@ -1,5 +1,48 @@
 # Change log
 
+## Version 14 - Resource Center · December 7, 2026
+
+Resource Center (new top-level menu item "Resources", between The Intelligent
+Factory and Company)
+- New `resources.html`: a featured piece at the top, then sections. Cost
+  Control Corner and Videos are showing. Articles, Blog, Published Articles and
+  Research sections are built in but hidden until they have content. Section
+  tabs appear once two or more sections are showing.
+- Videos section with the five videos from the Envoy YouTube channel: cards
+  with thumbnail, length and a one-line description that open the video on
+  YouTube in a new tab, plus a "See all videos on YouTube" button. Thumbnails
+  load from YouTube's image server (i.ytimg.com).
+- Five Cost Control Corner pieces as Envoy-branded pages:
+  - `resources-basis-weight-apex.html` (Run the Apex: Basis Weight Savings), featured
+  - `resources-chemical-overfeed.html` (The Cost of Chemical Overfeed)
+  - `resources-process-variability.html` (The Cost of Process Variability)
+  - `resources-residual-carbonate.html` (Residual Carbonate: The Hidden Tax on Lime)
+  - `resources-power-of-one-percent.html` (The Power of One Percent)
+  Light copy edits: Envoy product names, US spelling, self-references to
+  "Envoy's materials" rewritten, the "presentation" reference removed. The
+  chemical overfeed and process variability pieces were expanded from short
+  newsletter text; the overfeed cost range is labeled illustrative.
+- New `css/insights.css`, `js/insights.js` and `assets/insights/` (internal
+  file names; visitors don't see them).
+- Resources added to the desktop menu, mobile menu and footer on all pages,
+  including demo, privacy, terms, thank-you and 404.
+- `articles.html` now forwards to `resources.html`; `_redirects` sends
+  /articles.html there too. The Intelligent Factory "Also from" line links to
+  the Resource Center.
+- `_redirects`: the old site's Run the Apex address now goes to
+  `resources-basis-weight-apex.html` (was Smart Centerlines), and /blog/* goes
+  to `resources.html` (was The Intelligent Factory).
+- `sitemap.xml`: articles.html removed; the six Resource Center pages added.
+- The "In the Works" list of upcoming titles is kept in `resources.html` as a
+  hidden comment until the group agrees on it.
+- New guide: `docs/ADDING-INSIGHTS.md` (how to add to the Resource Center).
+
+Known limitations
+- The racing image from the Apex piece was left out: it shows another
+  company's signage and car livery and carries an AI-tool watermark.
+- Pieces show no author or date yet.
+- `research.html` is unchanged and still a placeholder.
+
 ## Version 12 - Home page hero image, white area made transparent · November 24, 2026
 
 - Home page hero: the photo of the man had a white haze and a white base baked into

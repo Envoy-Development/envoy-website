@@ -4,8 +4,9 @@
 /careers      /careers.html      301
 /contact      /contact.html      301
 /scheduling   https://bookings.cloud.microsoft/book/Scheduling@envoydevelopment.com/?ismsaljsauthenabled   302
-/smart-centerlines-run-the-apex-for-basis-weight-savings/*   /smart-centerlines.html   301
-/blog/*       /intelligent-factory.html   301
+/smart-centerlines-run-the-apex-for-basis-weight-savings/*   /resources-basis-weight-apex.html   301
+/blog/*       /resources.html   301
 /sample-page/*   /   301
 /category/*   /   301
 /author/*     /about.html   301
+/articles.html   /resources.html   301!

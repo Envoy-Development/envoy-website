@@ -1,10 +1,13 @@
 # Project state
 
-Updated November 24, 2026. Owner: Gordon Jones, Envoy Development.
+Updated December 7, 2026. Owner: Gordon Jones, Envoy Development.
 
 ## Current work
 
-- Version 13 (November 24, 2026) is the current revision. See `CHANGELOG.md`.
+- Version 14 (December 7, 2026) adds the Resource Center (menu: Resources),
+  starting with the Cost Control Corner. See `CHANGELOG.md` and
+  `docs/ADDING-INSIGHTS.md`.
+- Version 13 (November 24, 2026): booking calendar on the demo page.
 - Local working copy: `C:\Apps\EnvoyWebsite3\envoy-website` (moved from
   `C:\Apps\EnvoyWebsite\envoy-website` on November 9, 2026). It is a Git
   repository; Gordon commits to `main`.
